@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Chi</h1>
-<h3 align="center">Data Scientist / ML Engineer · IAM & AI Security Automation</h3>
+<h3 align="center">Data Scientist / ML Engineer / Security Analyst · Learning AI Safety & Security</h3>
 
 
 ---
@@ -7,11 +7,12 @@
 ### 🧭 About me
 
 - 🎓 BSc in Data Science in Economics and Business - National Economics University, Hanoi
-- 🔐 Security Analyst (IAM/SoD) at **National Australia Bank Innovation Vietnam** - Acess data analysis, building automation on SOD - SailPoint IdentityIQ, XML-based role/policy deployment, and pattern-mining for ABAC
+- 🔐 Security Analyst (IAM/SoD) at **National Australia Bank Innovation Vietnam** - Data analysis (identiy access, access profile), building automation on SOD - SailPoint IdentityIQ, XML-based role/policy deployment, and pattern-mining for ABAC
 - 🧠 Deep learning research: medical image classification, image colorization, transfer learning
 - 🏆 1st Place, **NAB Global Hack The Box Challenge** (Cybersecurity CTF) - solo, 10/10 challenges solved
 - 🏆 Top 3, GS AI Security Hackathon
 - 🚀 Currently building: red-teaming / open-weight model safety projects (refusal-direction analysis, adversarial robustness)
+- 📚 Currently deepening my knowledge across AI safety and AI security more broadly
 
 ---
 
@@ -39,6 +40,7 @@
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
+<p align="left"><sub><i>Continue expanding skills...</i></sub></p>
 ---
 
 ### 📌 Featured projects
@@ -53,4 +55,4 @@
 ---
 
 
-<p align="center"><i>Open to opportunities in AI safety, AI security, and applied machine learning.</i></p>
+<p align="center"><i>Open to opportunities in Data Science, Data Analyst, AI safety, AI security, and applied machine learning.</i></p>
