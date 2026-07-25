@@ -52,13 +52,5 @@
 
 ---
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[username]&show_icons=true&theme=default" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[username]&layout=compact&theme=default" alt="Top languages" height="165"/>
-</p>
-
----
 
 <p align="center"><i>Open to opportunities in AI safety, AI security, and applied machine learning.</i></p>
